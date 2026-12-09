@@ -1,76 +1,121 @@
-# 🎮 AI Tic-Tac-Toe
+# AI Tic-Tac-Toe
 
-An interactive AI-based Tic-Tac-Toe game built using **Python** and **Streamlit**. Play against an intelligent computer opponent with three difficulty levels.
+A browser-based Tic-Tac-Toe game built with Python and Streamlit. Play
+against a computer opponent with three difficulty levels and choose
+whether you want to play as X or O.
 
-## 🚀 Features
+## Features
 
-- **Three Difficulty Levels**
-  - Easy – Random computer moves.
-  - Medium – Computer tries to win or block your winning move.
-  - Impossible – AI powered by the Minimax algorithm.
-- **Custom Player Symbols** – Choose X or O.
-- **Automatic AI Symbol Selection** – Computer takes the opposite symbol.
-- **Scoreboard** – Track your match results.
-- **Match History** – Review previous games.
-- **Professional Gaming Interface** – Modern dark-themed design.
+-   **Three difficulty levels**
+    -   **Easy:** The computer chooses an available move randomly.
+    -   **Medium:** The computer looks for an immediate win or blocks an
+        immediate player win before choosing another move.
+    -   **Impossible:** The computer uses the Minimax algorithm to make
+        optimal moves.
+-   **Choose your symbol:** Play as X or O. The computer automatically
+    takes the other symbol.
+-   **Scoreboard:** Track match results.
+-   **Match history:** Review previous match outcomes.
+-   **Streamlit interface:** Play in a web browser on your computer.
 
-## 🛠️ Technologies Used
+## Requirements
 
-- Python
-- Streamlit
-- Minimax Algorithm
+-   Python 3.9 or later
+-   pip (Python package installer)
+-   An internet connection for the initial installation of Streamlit
 
-## 💻 Requirements
+## Project files
 
-- Python 3.10 or later
-- pip
-- Internet connection for installing dependencies
+The product package should contain:
 
-## 📥 Installation
-
-**Step 1:** Download or clone this repository.
-
-**Step 2:** Open the project folder in your terminal.
-
-**Step 3:** Install the required packages:
-
-```bash
-pip install -r requirements.txt
+``` text
+AI_Tic_Tac_Toe/
+├── app.py
+├── requirements.txt
+├── README.md
+└── LICENSE.txt
 ```
 
-## ▶️ Run the Game
+`LICENSE.txt` will describe the usage rights and restrictions supplied
+with your purchase.
 
-Execute this command:
+## Installation
 
-```bash
+1.  Install Python 3.9 or later if it is not already installed.
+2.  Extract the project ZIP file to a folder on your computer.
+3.  Open a terminal or command prompt in that folder.
+4.  (Recommended) Create and activate a virtual environment.
+
+### Windows
+
+``` bash
+py -m venv .venv
+.venv\Scripts\activate
+```
+
+### macOS / Linux
+
+``` bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+5.  Install the required package:
+
+``` bash
+python -m pip install -r requirements.txt
+```
+
+## Run the game
+
+From the project folder, run:
+
+``` bash
 python -m streamlit run app.py
 ```
 
-The game will open in your web browser.
+Streamlit will show a local address in the terminal, usually:
 
-Usually, the local address is:
+``` text
+http://localhost:8501
+```
 
-`http://localhost:8501`
+Open that address in your web browser to play. Keep the terminal window
+open while using the game. To stop the app, press `Ctrl+C` in the
+terminal.
 
-## 🎯 How to Play
+## How to play
 
-1. Choose your player symbol (X or O).
-2. Select a difficulty level.
-3. Click an empty square to make your move.
-4. The computer will automatically make its move.
-5. Get three matching symbols in a row, column, or diagonal to win!
+1.  Choose whether you want to play as X or O.
+2.  Select Easy, Medium, or Impossible difficulty.
+3.  Select a square on the 3 × 3 board to make your move.
+4.  The computer will make its move automatically.
+5.  Get three of your symbols in a row, column, or diagonal to win.
+6.  Start another match or reset the scoreboard using the controls in
+    the app.
 
-## 🧠 AI Algorithm
+## Troubleshooting
 
-The Impossible difficulty uses the **Minimax Algorithm**, a decision-making algorithm commonly used in two-player games.
+-   **`streamlit: command not found`:** Activate your virtual
+    environment and run `python -m pip install -r requirements.txt`
+    again. Then use `python -m streamlit run app.py`.
+-   **Port 8501 is already in use:** Stop the other Streamlit process,
+    or follow the alternative port shown by Streamlit.
+-   **A package is missing:** Check that the virtual environment is
+    active and install dependencies using the command above.
+-   **The browser page does not open automatically:** Copy the
+    `http://localhost:8501` address shown in the terminal and paste it
+    into your browser.
 
-## 📌 Project Information
+## Notes
 
-**Project Name:** AI Tic-Tac-Toe  
-**Language:** Python  
-**Framework:** Streamlit  
-**Category:** Artificial Intelligence / Game Development
+-   Easy and Medium are designed for more casual play; they do not
+    guarantee optimal computer play.
+-   Impossible uses Minimax for optimal Tic-Tac-Toe play.
+-   This project requires Python and Streamlit to run locally. It is not
+    a standalone mobile app.
 
----
+## Support
 
-Developed with ❤️ using Python.
+For help, contact the seller using the contact details provided on the
+product's sales page.
