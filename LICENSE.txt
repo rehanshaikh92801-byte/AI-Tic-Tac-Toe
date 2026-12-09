@@ -1,0 +1,46 @@
+AI TIC-TAC-TOE – NON-EXCLUSIVE SOFTWARE LICENSE
+
+Copyright (c) 2026 [Your Legal Name]
+
+All rights reserved.
+
+1. LICENSE GRANT
+
+The seller grants the purchaser a non-exclusive, non-transferable license to use the purchased copy of the AI Tic-Tac-Toe software.
+
+2. PERMITTED USE
+
+The purchaser is permitted to:
+- Install and run the software.
+- Use it for personal and educational purposes.
+- Use it in academic projects and demonstrations.
+- Modify the source code for personal use.
+- Use the software in their own projects, including commercial projects.
+
+3. RESTRICTIONS
+
+The purchaser is NOT permitted to:
+- Resell or redistribute the original source code as a standalone product.
+- Share, publish, or distribute the source code to third parties.
+- Claim ownership or original authorship of the seller's original code.
+- Sell or sublicense copies of this software without written permission.
+
+4. COPYRIGHT OWNERSHIP
+
+The original copyright and ownership of the software remain with the seller.
+
+This is a non-exclusive license. The seller retains the right to sell and license the same software to multiple purchasers.
+
+5. THIRD-PARTY COMPONENTS
+
+Python, Streamlit, and other third-party components remain subject to their respective licenses and terms.
+
+6. NO WARRANTY
+
+The software is provided "AS IS", without warranties of any kind, to the extent permitted by applicable law.
+
+7. ACCEPTANCE
+
+By purchasing, downloading, or using this software, the purchaser agrees to the terms of this license.
+
+END OF LICENSE
