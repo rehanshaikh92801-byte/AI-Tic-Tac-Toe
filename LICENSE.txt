@@ -1,7 +1,6 @@
 AI TIC-TAC-TOE – NON-EXCLUSIVE SOFTWARE LICENSE
 
-Copyright (c) 2026 [Your Legal Name]
-
+Copyright (c) 2026 Rehanali Usman Shaikh
 All rights reserved.
 
 1. LICENSE GRANT
